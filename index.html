@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="줄의 리듬에 맞춰 점프하는 마을 줄넘기 공개 데모"
+    />
+    <title>마을 줄넘기 · 공개 데모</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="tag">브라우저 데모</span>
+        <h1>마을 줄넘기</h1>
+        <p>발밑으로 줄이 내려올 때, 타이밍에 맞춰 점프하세요.</p>
+      </header>
+      <section class="panel arena" aria-label="줄넘기 연습장">
+        <div class="scoreboard">
+          <span>점수 <strong id="score">0</strong></span
+          ><span>콤보 <strong id="combo">0</strong></span
+          ><span>남은 시간 <strong id="time">24초</strong></span>
+        </div>
+        <canvas
+          id="arena"
+          width="800"
+          height="410"
+          role="img"
+          aria-label="줄이 회전하는 마을 연습장"
+        ></canvas>
+        <div class="actions">
+          <button class="primary" id="start" type="button">연습 시작</button
+          ><button id="jump" type="button" disabled>점프 · Space</button>
+        </div>
+        <p class="status" id="status" role="status">
+          시작을 누르면 줄이 돌아갑니다.
+        </p>
+      </section>
+      <footer>한 명이 플레이하는 24초 연습 모드입니다.</footer>
+    </main>
+  </body>
+</html>
